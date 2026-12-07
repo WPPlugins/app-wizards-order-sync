@@ -1,0 +1,12 @@
+.otgs-screen .otgs-card { background: #fff; border: 1px solid #c3c4c7; border-left: 4px solid #dba617; padding: 0.25em 1em; max-width: 860px; margin: 1em 0; }
+.otgs-screen .otgs-card--ok { border-left-color: #00a32a; }
+.otgs-screen .otgs-steps { max-width: 860px; }
+.otgs-screen .otgs-script { max-width: 860px; font-size: 12px; }
+.otgs-screen .otgs-statuses label { display: inline-block; margin: 0 1em 0.4em 0; }
+.otgs-screen .otgs-columns, .otgs-screen .otgs-log { max-width: 860px; }
+.otgs-screen .otgs-ok { color: #2e7d32; font-weight: 600; }
+.otgs-screen .otgs-fail { color: #c62828; }
+.otgs-screen .otgs-job--done strong { color: #2e7d32; }
+.otgs-screen .otgs-job--failed strong { color: #c62828; }
+.otgs-screen .otgs-pro-note { background: #fff; border: 1px solid #c3c4c7; border-left: 4px solid #7f54b3; padding: 0.25em 1.5em 0.5em; margin-top: 1.5em; max-width: 820px; }
+.otgs-screen .otgs-pro-note ul { list-style: disc; margin-left: 1.5em; }
